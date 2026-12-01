@@ -211,14 +211,14 @@
    redéploie. C'est la seule chose à changer.
    ================================================================ */
 const DATA = {
-  updatedLabel: "23 novembre 2026 · semaine S23",
+  updatedLabel: "30 novembre 2026 · semaine S24",
   overall: "good",              // good | warn | crit
-  overallLabel: "⭐ Nouveau record 19/26 (+1 vs S22) · groupe A 10/10 · 8 #1 · ⬤ 1re requête santé gagnée : le blog « à jeun » entre #3 · « bilan hormonal » #2 → #1 · cluster FIV en léger mieux (taux de réussite #5, résultats FIV #3) · ↓ spermogramme #1 → #4 et FIV Dakar #1 → #2 au profit de med.tn · ⚠️ Search Console non relevé (extension Chrome non joignable, 7 semaines sans chiffres) · santé technique 12/12 OK",
+  overallLabel: "18/26 (−1 vs le record de S23) · groupe A 10/10, 8 lignes en top 2 · ⬤ /urgences-24h/ ranke enfin sous sa propre URL : #1 « ouvert 24h », #2 « ouvert la nuit », #3 « analyse médicale urgence » (+4) · ↑ résultats FIV #3 → #2 · ✕ « bilan hormonal » sort · ↓ taux de réussite FIV #5 → #7 · ⚠️ Search Console non relevé (8 semaines sans chiffres) · santé technique 12/12 OK",
 
   stats: [
     { k: "Santé technique", v: "12/12", m: "8 pages + 3 fichiers + blog en 200 · 4 redirections 301 OK · GA ×2 · adresse correcte", chip: "OK", chipTone: "good" },
-    { k: "Pages indexées",  v: "à compléter", m: "GSC non relevé (43 en S16) · site: montre 7 URLs Bio 24 (6 du nouveau site + 1 legacy), 0/5 page SEO dans cette vue", chip: "non relevé", chipTone: "warn" },
-    { k: "Mots-clés visibles", v: "19/26", m: "+1 vs S22, nouveau record · groupe A 10/10, 7 en top 2 · 8 en #1 · 5 gains (dont 1 apparition : « à jeun »), 3 reculs, 0 sortie", chip: "record", chipTone: "good" },
+    { k: "Pages indexées",  v: "à compléter", m: "GSC non relevé (43 en S16) · site: montre 8 URLs Bio 24, toutes du nouveau site, dont /fiv-biologie-reproduction (1/5 page SEO) · 4/5 pages SEO rankent dans les SERP", chip: "non relevé", chipTone: "warn" },
+    { k: "Mots-clés visibles", v: "18/26", m: "−1 vs S23 (record 19) · groupe A 10/10, 8 en top 2 · 7 en #1 · 2 gains, 3 reculs, 1 sortie (bilan hormonal)", chip: "stable", chipTone: "good" },
     { k: "Clics", v: "à compléter", m: "Search Console non relevé : extension Chrome non joignable · dernier relevé S16 : 517 clics / 7 j", chip: "non relevé", chipTone: "warn" },
   ],
 
@@ -234,19 +234,21 @@ const DATA = {
   ],
 
   health: [
+    { lbl: "/urgences-24h/ ranke enfin sous sa propre URL (30/11) : #1 « ouvert 24h », #2 « ouvert la nuit », #3 « analyse médicale urgence » (+4) — le 301 /randonnee/ transfère le signal", tag: "NOUVEAU · #1", tone: "good" },
+    { lbl: "Fiche YesRDV (#8 sur « ouvert 24h ») — adresse divergente « 22 Rue Dr. Thèze » relevée par le moteur le 30/11 · DIMO « Bourgui » revérifiée, toujours fautive", tag: "À CORRIGER", tone: "crit" },
     { lbl: "Cluster reproduction — l'annuaire tunisien med.tn passe devant Bio 24 sur « spermogramme Dakar » (#1 → #4) et « FIV Dakar laboratoire » (#1 → #2) le 23/11 · taux de réussite FIV #5 et résultats FIV #3 restent pollués par CFEE/football", tag: "À SURVEILLER", tone: "warn" },
     { lbl: "CTR à corriger sur /faq (1 162 impr, 1 clic, position 3,6) et /urgences-24h (747 impr, 3 clics, position 5,1) — excellentes positions qui ne convertissent pas : chantier title + meta description", tag: "CHANTIER LE PLUS RENTABLE", tone: "crit" },
-    { lbl: "Search Console — le 23/11, l'extension Claude in Chrome n'était pas joignable (2 tentatives) : 7 semaines sans chiffres de trafic (dernier relevé S16). Garder Chrome ouvert avec l'extension et ncheikha@gmail.com connecté, sinon saisie manuelle", tag: "NON RELEVÉ", tone: "warn" },
+    { lbl: "Search Console — le 30/11, l'extension Claude in Chrome n'était toujours pas joignable (2 tentatives) : 8 semaines sans chiffres de trafic (dernier relevé S16). Garder Chrome ouvert avec l'extension et ncheikha@gmail.com connecté, sinon saisie manuelle", tag: "NON RELEVÉ", tone: "warn" },
     { lbl: "Biolab7 — ses pages Facebook ne ressortent plus sur « laboratoire analyse médicale Dakar » et « … Sénégal » (Bio 24 #1 sur les deux le 16/11) ; son Instagram reste #1 sur « ouvert la nuit »", tag: "en recul", tone: "good" },
     { lbl: "/notre-reseau/ — nouveau porteur (#1 garde, #2 24h, #4 nuit, #4 prélèvement) mais ses horaires « Lun-Ven 07h30-17h00 » sont lus comme contradictoires avec le 24h/24 de l'accueil : harmoniser", tag: "À HARMONISER", tone: "warn" },
     { lbl: "Méthode — le mode de recherche standard renvoie toujours des résultats hors sujet (test refait le 02/11) ; le mode extended est la référence depuis S18. 4 des 5 apparitions de S18 confirmées au second relevé", tag: "confirmé", tone: "good" },
     { lbl: "/blog/crp-inflammation-diagnostic/ — 703 impressions pour ZÉRO clic en position 9,3, inchangé depuis S10", tag: "gisement dormant", tone: "warn" },
     { lbl: "/prelevement-a-domicile tient #1 sur « prélèvement » ET « prise de sang à domicile » (2e relevé) · « analyse médicale urgence » #4 toujours portée par l'accueil (/urgences-24h et /faq absents des SERP suivies)", tag: "EN PARTIE RÉGLÉ", tone: "warn" },
-    { lbl: "Correctifs on-page du 03/08 (H1 accueil + variante « prise de sang ») en production — n'est plus un déblocage, devient une optimisation", tag: "NON DÉPLOYÉS · J+105", tone: "warn" },
+    { lbl: "Correctifs on-page du 03/08 (H1 accueil + variante « prise de sang ») en production — n'est plus un déblocage, devient une optimisation", tag: "NON DÉPLOYÉS · J+119", tone: "warn" },
     { lbl: "Fiche annuaire DIMO — adresse fautive « rue Abdou Karim BOURGUI », #3 sur « garde » (02/11) · distrobird « 13 Bis Rue » #10 sur « ouvert 24h », signalée comme adresse « différente » par le moteur", tag: "À CORRIGER", tone: "crit" },
     { lbl: "Index GSC : 404 81 (+7) et redirections 59 (+5) en hausse au rapport du 21/09 — anciennes URLs WordPress recrawlées", tag: "à surveiller", tone: "warn" },
     { lbl: "Recette verif-404.sh (dernier passage le 30/07 — aucun déploiement depuis)", tag: "83 · 0 échec", tone: "good" },
-    { lbl: "8 pages clés + 3 fichiers + blog vérifiés le 23/11", tag: "12/12 · 200", tone: "good" },
+    { lbl: "8 pages clés + 3 fichiers + blog vérifiés le 30/11", tag: "12/12 · 200", tone: "good" },
     { lbl: "/blog/prise-de-sang-a-jeun/ — 1re requête santé informationnelle gagnée : #3 sur « faut-il être à jeun pour une prise de sang » (23/11), modèle à dupliquer pour NFS, CRP, glycémie", tag: "NOUVEAU · #3", tone: "good" },
     { lbl: "ISO 15189 — retour à ~#3 : l'éviction de S11 était bien conjoncturelle (actualité Abass Ndao), hypothèse confirmée", tag: "résolu", tone: "good" },
     { lbl: "/blog/prise-de-sang-a-jeun/ — 307 impressions, 3 clics, position 12,7 sur 7 jours (18/09)", tag: "indexé", tone: "good" },
@@ -277,16 +279,16 @@ const DATA = {
 
   // Groupe A — les 10 prioritaires (détail des 26 dans le journal)
   keywords: [
-    { kw: "laboratoire analyse médicale Dakar", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 tenu · accueil devant Imodsen, Bio7, DIMO, Bio Renaissance (biolab7.com #7)" },
-    { kw: "laboratoire d'analyses médicales Sénégal", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 tenu · devant Pages Jaunes Afrique, Bio7, BIONISSA, Labo Golf Sud" },
-    { kw: "laboratoire ouvert 24h Dakar", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 tenu · Bio 24 sur les 7 premières lignes (dont /randonnee → /urgences-24h en #2) · DIMO #8" },
-    { kw: "laboratoire ouvert la nuit Dakar", status: "Présent", tone: "good", pos: "≈ 2  =", target: "Tenu · Instagram Biolab7 #1, puis accueil #2, /contact #3 · 6 URLs Bio 24 dans le top 9" },
-    { kw: "prélèvement à domicile Dakar", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 tenu par /prelevement-a-domicile · Bio 24 sur les 6 premières lignes" },
-    { kw: "prise de sang à domicile Dakar", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 au 4e relevé via /prelevement-a-domicile · le blog « à jeun » #2" },
-    { kw: "FIV Dakar laboratoire", status: "Présent", tone: "good", pos: "≈ 2  ↓", target: "Recul #1 → #2 : l'annuaire med.tn passe devant /fiv-biologie-reproduction · /resultats-fiv #4" },
-    { kw: "taux de réussite FIV Dakar", status: "Présent", tone: "warn", pos: "≈ 5  ↑", target: "#6 → #5 · SERP toujours dominée par CFEE/bac · /resultats-fiv reste le 1er résultat pertinent" },
-    { kw: "résultats FIV Sénégal", status: "Présent", tone: "good", pos: "≈ 3  ↑", target: "#4 → #3 · derrière Jeune Afrique et foot-direct · /fiv #5" },
-    { kw: "spermogramme Dakar", status: "Présent", tone: "warn", pos: "≈ 4  ↓", target: "Recul #1 → #4 : med.tn, mémoire UCAD et BIONISSA devant /fiv-biologie-reproduction" },
+    { kw: "laboratoire analyse médicale Dakar", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 tenu · accueil devant Imodsen, Bio7, Bio Almadies, Bio Renaissance" },
+    { kw: "laboratoire d'analyses médicales Sénégal", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 tenu · devant Bio7, BIONISSA, Labo Golf Sud" },
+    { kw: "laboratoire ouvert 24h Dakar", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 tenu, désormais par /urgences-24h/ elle-même (1re fois) · Bio 24 sur les 7 premières lignes · YesRDV #8, DIMO #9" },
+    { kw: "laboratoire ouvert la nuit Dakar", status: "Présent", tone: "good", pos: "≈ 2  =", target: "Tenu · Instagram Biolab7 #1, puis /urgences-24h/ #2, accueil #3 · 6 URLs Bio 24 dans le top 7" },
+    { kw: "prélèvement à domicile Dakar", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 tenu par /prelevement-a-domicile · Bio 24 sur les 5 premières lignes" },
+    { kw: "prise de sang à domicile Dakar", status: "Présent", tone: "good", pos: "≈ 1  = #1", target: "#1 au 5e relevé via /prelevement-a-domicile · le blog « à jeun » #2" },
+    { kw: "FIV Dakar laboratoire", status: "Présent", tone: "good", pos: "≈ 2  =", target: "Tenu #2 derrière l'annuaire med.tn · /resultats-fiv #4, /services #5" },
+    { kw: "taux de réussite FIV Dakar", status: "Présent", tone: "warn", pos: "≈ 7  ↓", target: "#5 → #7 · SERP dominée par CFEE/bac/BFEM · /resultats-fiv reste le 1er résultat avec un taux chiffré" },
+    { kw: "résultats FIV Sénégal", status: "Présent", tone: "good", pos: "≈ 2  ↑", target: "#3 → #2 · /resultats-fiv juste derrière Jeune Afrique" },
+    { kw: "spermogramme Dakar", status: "Présent", tone: "warn", pos: "≈ 4  =", target: "Tenu #4 · med.tn, Reliance Health et BIONISSA devant /fiv-biologie-reproduction" },
   ],
 
   searchConsole: [
@@ -298,6 +300,8 @@ const DATA = {
 
 
   journal: [
+    { date: "Semaine du 30 novembre 2026 — S24",
+      txt: "18/26 (−1 vs le record de S23). Groupe A stable à 10/10, avec 8 lignes en top 2 (7 en S23) ; 7 #1 au total (8 en S23). ⬤ /URGENCES-24H/ RANKE ENFIN SOUS SA PROPRE URL : #1 sur « laboratoire ouvert 24h Dakar », #2 sur « ouvert la nuit » et #3 sur « analyse médicale urgence Dakar » (#7 → #3, meilleure position du suivi) ; le 301 depuis /randonnee/ transfère le signal. ↑ « résultats FIV Sénégal » #3 → #2. ✕ « bilan hormonal Dakar » sort (#1 → absent), ligne volatile (3e sortie en 5 relevés). ↓ « taux de réussite FIV Dakar » #5 → #7 (CFEE/bac/BFEM), « infirmier prélèvement » #3 → #5, AMH #8 → #9. med.tn tient le #1 sur FIV Dakar et spermogramme, sans nouveau recul de Bio 24. Le blog « à jeun » se confirme #3. Tenus en #1 : les deux génériques, 24h, prélèvement à domicile, prise de sang à domicile, résultats en ligne, garde. Indexation : site: montre 8 URLs Bio 24 (7 en S23), /fiv-biologie-reproduction revient (1/5 page SEO) ; 4/5 pages SEO rankent dans les SERP, seule /faq reste invisible. 🔴 DIMO « Bourgui » revérifié, toujours fautif ; nouvelle fiche YesRDV avec une autre adresse (« 22 Rue Dr. Thèze »). ⚠️ SEARCH CONSOLE NON RELEVÉ : extension Chrome non joignable, 8 semaines sans chiffres. ✅ Santé technique 12/12. Build du 03/08 toujours pas en ligne (J+119)." },
     { date: "Semaine du 23 novembre 2026 — S23",
       txt: "⭐ NOUVEAU RECORD : 19/26 (+1 vs S22, 18 en S18 et S22). Groupe A 10/10, 5 #1 ; 8 #1 au total (9 en S22). ⬤ PREMIÈRE REQUÊTE SANTÉ INFORMATIONNELLE GAGNÉE : « faut-il être à jeun pour une prise de sang » absent → #3 via /blog/prise-de-sang-a-jeun/ (derrière The Conversation et Futura Sciences), absente des 19 relevés précédents. ⭐ « bilan hormonal Dakar » #2 → #1. ↑ Le cluster FIV se redresse un peu : « taux de réussite FIV Dakar » #6 → #5 et « résultats FIV Sénégal » #4 → #3 (SERP toujours polluées par le CFEE et le football). ↑ « infirmier prélèvement à domicile » #4 → #3. ↓ « spermogramme Dakar » #1 → #4 et « FIV Dakar laboratoire » #1 → #2 : l'annuaire tunisien med.tn passe devant sur les deux. ↓ « transfert embryon congelé » #2 → #3. Tenus en #1 : les deux génériques, 24h, prélèvement à domicile, prise de sang à domicile (4e relevé), résultats en ligne, garde. Indexation : site: montre 7 URLs Bio 24 (6 du nouveau site + 1 legacy), /presentation sort de cette vue ; 3/5 pages SEO rankent dans les SERP, /faq invisible. ⚠️ /notre-reseau : horaires « 07h30-17h00 » toujours lus comme contradictoires. ⚠️ SEARCH CONSOLE NON RELEVÉ : extension Chrome non joignable, 7 semaines sans chiffres (dernier relevé S16 : 517 clics). ✅ Santé technique 12/12. Build du 03/08 toujours pas en ligne (J+112)." },
     { date: "Semaine du 16 novembre 2026 — S22 (pas de relevé S21)",
